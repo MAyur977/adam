@@ -1,0 +1,7 @@
+                                      ADMH (mock data) - Analysis Medical History
+
+Unique Subject Identifier  Reported Term for the Medical History  Analysis Start Date  Analysis End Date  Planned Treatment
+XXX-YYY-103-01-1001        Seasonal_allergies                               05MAR2018          30APR2018  Placebo
+XXX-YYY-103-01-1002        Hypertension                                     01JAN2015          15JUN2018  Xanomeline_H
+XXX-YYY-103-01-1003        Migraine                                         11JAN2019          11JAN2019  Xanomeline_L
+
