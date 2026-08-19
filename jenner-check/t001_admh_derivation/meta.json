@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_admh_derivation",
+  "source_file": "ADMH (1).sas",
+  "source_blob_sha": "11e58cf657376a00caab3d47693aad7fbb0aa196",
+  "source_commit": "02a00cf9f07b0d910716554e24eeeaeab509997e",
+  "notes": "CDISC ADaM ADMH (Analysis Medical History) derivation program: builds ADMH from SDTM MH, SUPPMH, and ADSL, including the partial-date (mhstdtc/mhendtc) imputation logic, MHCLSIG supplemental-qualifier merge, and the final KEEP/LABEL/RETAIN block, all preserved verbatim from the author's script. Adapted by replacing the two hardcoded external LIBNAMEs (SDTM_d -> /home/u40260356/STUDY/SDTM_DATA, and the output adam -> /home/u63364757/ADAM code/Adam data) with small inline DATALINES for mh/suppmh/adsl and a WORK output dataset, and appending a PROC PRINT of the resulting admh so the run produces visible output. Data provenance: repo has no README/CONTRIBUTING and does not explicitly identify its source data as the public CDISC Pilot (Xanomeline/Placebo) study, so although the domain/variable shape resembles that convention, values were NOT reused as-is; all datalines below are fabricated synthetic mock data matching the columns/types the script reads, not the author's real study data. No real or ambiguous-provenance subject-level clinical data is shipped in this bundle."
+}
